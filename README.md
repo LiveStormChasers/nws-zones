@@ -131,3 +131,5 @@ repository's own licence.
 ## Website map pictures
 
 `map-*.webp`, `graphics-style-web.json` and `depth-web.json` are the background maps for the graphics on livestormchasers.com. The website reads them at a fixed commit, so do not rename or delete them. Map data: OpenFreeMap, OpenMapTiles, OpenStreetMap contributors (ODbL). Ocean depth and some roads: Natural Earth (public domain). Hills: Mapzen terrain tiles on AWS.
+
+`towns-web.json` (town names for the website maps) is made from GeoNames, https://www.geonames.org, CC BY 4.0. `map-style-chasers.json` is the Live Chasers Map style.
