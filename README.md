@@ -127,3 +127,7 @@ Licence
 See LICENSE. The zone geometry is public domain and unrestricted. The build
 workflow and the curation of the patches file are the only parts under the
 repository's own licence.
+
+## Website map pictures
+
+`map-*.webp`, `graphics-style-web.json` and `depth-web.json` are the background maps for the graphics on livestormchasers.com. The website reads them at a fixed commit, so do not rename or delete them. Map data: OpenFreeMap, OpenMapTiles, OpenStreetMap contributors (ODbL). Ocean depth and some roads: Natural Earth (public domain). Hills: Mapzen terrain tiles on AWS.
